@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P. Lahari - Resume</title>
+    <style>
+        /* CSS reset & variables */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            color: #1A202C;
+            line-height: 1.4;
+            padding: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #ffffff;
+        }
+        
+        /* Header styles */
+        header {
+            text-align: center;
+            margin-bottom: 16px;
+        }
+        h1 {
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 6px;
+            color: #000000;
+        }
+        .contact-info {
+            font-size: 11px;
+            color: #4A5568;
+            word-spacing: 1px;
+        }
+        .contact-info a {
+            color: #4A5568;
+            text-decoration: none;
+        }
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* Section layout */
+        section {
+            margin-bottom: 16px;
+        }
+        h2 {
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #000000;
+            margin-bottom: 4px;
+            display: flex;
+            align-items: center;
+        }
+        .section-line {
+            height: 1px;
+            background-color: #A0AEC0;
+            margin-bottom: 8px;
+            border: none;
+        }
+        p.summary-text {
+            font-size: 11px;
+            color: #2D3748;
+            text-align: justify;
+        }
+
+        /* Education & Experience Blocks */
+        .item-block {
+            margin-bottom: 10px;
+        }
+        .item-block:last-child {
+            margin-bottom: 0;
+        }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: #000000;
+        }
+        .item-sub {
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            color: #2D3748;
+            margin-top: 2px;
+        }
+        
+        /* Skills styles */
+        .skills-list {
+            font-size: 11px;
+            color: #2D3748;
+        }
+        .skills-list p {
+            margin-bottom: 4px;
+        }
+        .skills-list p:last-child {
+            margin-bottom: 0;
+        }
+        .skills-label {
+            font-weight: 700;
+            color: #000000;
+        }
+
+        /* Bullet lists (Projects, Achievements, Leadership) */
+        ul {
+            list-style-type: disc;
+            margin-left: 18px;
+            margin-top: 4px;
+        }
+        li {
+            font-size: 11px;
+            color: #2D3748;
+            margin-bottom: 4px;
+            text-align: justify;
+        }
+        li:last-child {
+            margin-bottom: 0;
+        }
+        li strong {
+            color: #000000;
+        }
+        .project-meta {
+            font-size: 10px;
+            font-style: italic;
+            color: #4A5568;
+            margin-top: 1px;
+        }
+
+        /* Print controls banner */
+        .print-banner {
+            background-color: #EDF2F7;
+            border: 1px solid #CBD5E0;
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .print-banner p {
+            font-size: 12px;
+            color: #4A5568;
+        }
+        .print-btn {
+            background-color: #3182CE;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            font-size: 12px;
+            font-weight: 600;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .print-btn:hover {
+            background-color: #2B6CB0;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+            }
+            .print-banner {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Print Banner Helper (Hidden on Print) -->
+    <div class="print-banner">
+        <p>This is a print-ready resume. Press <strong>Ctrl + P</strong> (or click print) to export it directly as a clean ATS-friendly PDF.</p>
+        <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+    </div>
+
+    <!-- Header Section -->
+    <header>
+        <h1>P. Lahari</h1>
+        <div class="contact-info">
+            +91-9392166095 &nbsp;|&nbsp; 
+            <a href="mailto:laharireddypa06@gmail.com">laharireddypa06@gmail.com</a> &nbsp;|&nbsp; 
+            <a href="https://linkedin.com/in/p-laharireddy" target="_blank">linkedin.com/in/p-laharireddy</a> &nbsp;|&nbsp; 
+            <a href="https://github.com/lahari" target="_blank">github.com/lahari</a> &nbsp;|&nbsp; 
+            Udaipur, Rajasthan
+        </div>
+    </header>
+
+    <!-- Summary Section -->
+    <section>
+        <h2>Summary</h2>
+        <hr class="section-line">
+        <p class="summary-text">
+            B.Tech fresher specializing in Artificial Intelligence and Machine Learning with hands-on experience in full-stack web development, machine learning model development, and data-driven problem solving. Proficient in Python, Java, C++, Django, FastAPI, and React. Strong foundation in data structures, algorithms, and object-oriented programming. Passionate about building scalable software solutions and continuously learning new technologies. Seeking a Software Development or AI/ML internship to contribute to impactful, real-world projects.
+        </p>
+    </section>
+
+    <!-- Education Section -->
+    <section>
+        <h2>Education</h2>
+        <hr class="section-line">
+        
+        <div class="item-block">
+            <div class="item-header">
+                <span>Sir Padampat Singhania University &ndash; Udaipur, Rajasthan</span>
+                <span>Aug 2023 &ndash; Jun 2027</span>
+            </div>
+            <div class="item-sub">
+                <span>Bachelor of Technology, Computer Science &ndash; Artificial Intelligence and Machine Learning</span>
+                <span>CGPA: 8.00/10</span>
+            </div>
+        </div>
+
+        <div class="item-block" style="margin-top: 8px;">
+            <div class="item-header">
+                <span>Kendriya Vidyalaya Bowenpally &ndash; Telangana</span>
+                <span>Jun 2023</span>
+            </div>
+            <div class="item-sub">
+                <span>CBSE &ndash; Mathematics, Physics, Chemistry (MPC)</span>
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section>
+        <h2>Technical Skills</h2>
+        <hr class="section-line">
+        <div class="skills-list">
+            <p><span class="skills-label">Languages:</span> Python, Java, C++, SQL</p>
+            <p><span class="skills-label">Web and Frameworks:</span> HTML5, CSS3, JavaScript, Django, FastAPI, React, REST API</p>
+            <p><span class="skills-label">AI and Machine Learning:</span> Machine Learning, Natural Language Processing, Scikit-learn, Generative AI, TF-IDF, Text Classification, Data Visualization</p>
+            <p><span class="skills-label">Databases:</span> MySQL, MongoDB, SQLite, Relational Databases</p>
+            <p><span class="skills-label">CS Fundamentals:</span> Data Structures, Algorithms, Object-Oriented Programming, Problem Solving</p>
+            <p><span class="skills-label">Tools and Cloud:</span> Git, GitHub, Microsoft Azure, NumPy, Pandas, VS Code</p>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section>
+        <h2>Projects</h2>
+        <hr class="section-line">
+
+        <!-- Project 1 -->
+        <div class="item-block">
+            <div class="item-header">
+                <span>Library Management and Book Recommendation System</span>
+            </div>
+            <div class="project-meta">Python, Django, SQLite, JavaScript, HTML5, CSS3</div>
+            <ul>
+                <li>Engineered a full-stack web application using Django and Python to digitize library operations including book issuance, returns, and user management, <strong>reducing manual effort by ~65%</strong> compared to the previous paper-based process.</li>
+                <li>Designed and implemented a content-based book recommendation engine using NLP techniques, <strong>improving simulated user engagement by ~40%</strong> and surfacing relevant titles across a catalogue of 500+ books.</li>
+                <li>Built a fully responsive UI with HTML5, CSS3, and JavaScript and integrated an SQLite relational database supporting <strong>100+ concurrent user records</strong> with structured data storage and retrieval.</li>
+            </ul>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="item-block" style="margin-top: 10px;">
+            <div class="item-header">
+                <span>Recipe Management System</span>
+            </div>
+            <div class="project-meta">Python, FastAPI, React, REST API, HTML5, CSS3</div>
+            <ul>
+                <li>Developed a full-stack application using FastAPI as the Python backend and React as the frontend, exposing <strong>5 RESTful CRUD API endpoints</strong> for seamless recipe management with sub-100ms response times.</li>
+                <li>Implemented dynamic search and filter functionality across <strong>200+ recipes</strong> and deployed a responsive component-based UI achieving <strong>100% cross-device compatibility</strong> (mobile, tablet, desktop).</li>
+                <li>Applied object-oriented programming principles and modular code design, <strong>reducing codebase complexity by ~30%</strong> and improving maintainability and scalability of the application.</li>
+            </ul>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="item-block" style="margin-top: 10px;">
+            <div class="item-header">
+                <span>Spam Detection System</span>
+            </div>
+            <div class="project-meta">Python, NLP, Scikit-learn, TF-IDF, Naive Bayes, SVM</div>
+            <ul>
+                <li>Built a machine learning text classification model using NLP and TF-IDF vectorization to detect spam messages, achieving <strong>95% accuracy</strong> and <strong>93% F1-score</strong> on a test dataset of 1,000+ samples.</li>
+                <li>Trained and evaluated Naive Bayes and SVM classifiers using Scikit-learn; performed data preprocessing and feature engineering, <strong>improving baseline accuracy by ~12 percentage points</strong> over untuned models.</li>
+                <li>Deployed a lightweight Python web interface for real-time spam prediction with <strong>average inference time under 50ms</strong>, delivering a complete end-to-end ML application.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Achievements & Certifications -->
+    <section>
+        <h2>Achievements and Certifications</h2>
+        <hr class="section-line">
+        <ul>
+            <li><strong>Hackathon Winner, TechGyan, IIT Hyderabad (2025):</strong> Secured first place among competing teams by developing an AI-powered solution leveraging Generative AI and ChatGPT tools.</li>
+            <li>Mastering Generative AI and ChatGPT &ndash; IIT Hyderabad, 2025</li>
+            <li>SQL Relational Database &ndash; IBM, 2025</li>
+            <li>Artificial Intelligence &ndash; IIT Bhubaneswar, 2024</li>
+            <li>Data Visualization &ndash; Online Certification</li>
+        </ul>
+    </section>
+
+    <!-- Leadership and Activities -->
+    <section>
+        <h2>Leadership and Activities</h2>
+        <hr class="section-line">
+        <ul>
+            <li><strong>Coordinator, NEP Sarth Initiative, SPSU:</strong> Led end-to-end coordination of 5+ student engagement programs, <strong>improving event participation rates by ~35%</strong> through structured planning and execution.</li>
+            <li><strong>Chess Event Organizer, SPSU:</strong> Independently organized a university-level chess tournament with <strong>30+ participants</strong>, managing registrations, scheduling, and smooth event operations.</li>
+        </ul>
+    </section>
+
+</body>
+</html>
